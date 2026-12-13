@@ -1,0 +1,174 @@
+{
+  "artistName": "John Legend",
+  "artistNameJa": "",
+  "albumTitle": "Muse",
+  "albumTitleJa": "",
+  "albumNumber": "1",
+  "identifier": "johnlegend7",
+  "reviewPara1": "John Legend、通算11作目のスタジオ・アルバム。\n            20年来の友人Pharrell Williamsが全16曲をプロデュースした初の本格タッグ作だ。Clipseの楽曲でのJohn Legendの歌声に触発されて始動し、パリのLouis\n            Vuitton本社スタジオ等で制作された。",
+  "reviewPara2": "コンセプトは「Black James Bond」というシネマティックな美学である。ピアノ・バラードの定型をあえて崩しつつも、Pharrellのプロデュースの下でも揺るがないJohn\n            Legend節が作品全体を貫いている。\n            ゴスペル、クラシック・ソウル、ドゥーワップ、アフロビーツ、ヒップホップを現代的に織り合わせている。",
+  "reviewPara3": "生演奏のストリングスやホーン、オルガンが醸す60〜70年代的な質感に、Pharrell Williams特有の4カウントや重厚な808ビートが融合し、映画音楽のように重層的なグルーヴを生み出している。\n            Pharrell自身も6曲に客演しており、そのほかでは⑫でのClipseのみ。\n            Pharrellの提案で持ち味である熱唱スタイルをあえて抑え、④や⑫では語りに近い話し歌い（Sprechgesang）に挑んでいる。",
+  "reviewPara4": "一方で⑤などでは温かく澄んだバリトン・ボイスが輝き、どんなビートに乗っても確かなソウルと品格が滲んでいる。\n            リリックでは、架空の主人公を設定し、クラブでのミューズとの出会いから誘惑、疑念、互いに傷つけ合う愛憎劇へと展開する恋愛物語を、ユーモアと皮肉を交えて描いている。一方、コンシャスなテーマを扱う⑭では、貧困や暴力、社会���不平等といった現実や先祖の夢にも踏み込んでいる。",
+  "score1": "5",
+  "score2": "3",
+  "score3": "1",
+  "score4": "4",
+  "producers": "Pharrell Williams(all)",
+  "guests": "Pharrell Williams, Clipse, Usher",
+  "amazonCom": "https://amzn.to/XXXXXXX",
+  "amazonJp": "https://amzn.to/XXXXXXX",
+  "appleMusic": "https://music.apple.com/us/album/6808358301",
+  "best50Year": "",
+  "best50Rank": "",
+  "relatedReviews": [
+    {
+      "identifier": "johnlegend6",
+      "artistName": "John Legend",
+      "albumTitle": "Bigger Love"
+    },
+    {
+      "identifier": "johnlegend5",
+      "artistName": "John Legend",
+      "albumTitle": "Darkness And Light"
+    },
+    {
+      "identifier": "johnlegend4",
+      "artistName": "John Legend",
+      "albumTitle": "Love In The Future"
+    },
+    {
+      "identifier": "johnlegend3",
+      "artistName": "John Legend",
+      "albumTitle": "Evolver"
+    },
+    {
+      "identifier": "johnlegend2",
+      "artistName": "John Legend",
+      "albumTitle": "Once Again"
+    },
+    {
+      "identifier": "johnlegend1",
+      "artistName": "John Legend",
+      "albumTitle": "Get Lifted"
+    },
+    {
+      "identifier": "jlegend-roots1",
+      "artistName": "John Legend &amp; The Roots",
+      "albumTitle": "Wake Up!"
+    }
+  ],
+  "tracks": [
+    {
+      "num": 1,
+      "title": "Muse (feat. Pharrell Williams)",
+      "composers": "John Stephens / Pharrell Williams",
+      "performer": "John Legend feat. Pharrell Williams",
+      "time": "2:43"
+    },
+    {
+      "num": 2,
+      "title": "Pray for Ya",
+      "composers": "John Stephens / Pharrell Williams / Kawan &quot;KP&quot; Prather / Samm\n                  Henshaw",
+      "performer": "John Legend",
+      "time": "3:18"
+    },
+    {
+      "num": 3,
+      "title": "Her Introduction",
+      "composers": "Matt Jones",
+      "performer": "John Legend",
+      "time": "0:19"
+    },
+    {
+      "num": 4,
+      "title": "Her (feat. Pharrell Williams)",
+      "composers": "John Stephens / Pharrell Williams / Kawan &quot;KP&quot; Prather / Samm\n                  Henshaw",
+      "performer": "John Legend feat. Pharrell Williams",
+      "time": "2:44"
+    },
+    {
+      "num": 5,
+      "title": "Daylight",
+      "composers": "John Stephens / Pharrell Williams / Samm Henshaw / Wayne Hector",
+      "performer": "John Legend",
+      "time": "3:17"
+    },
+    {
+      "num": 6,
+      "title": "Get Back (feat. Pharrell Williams)",
+      "composers": "John Stephens / Pharrell Williams / Kawan &quot;KP&quot; Prather",
+      "performer": "John Legend feat. Pharrell Williams",
+      "time": "3:35"
+    },
+    {
+      "num": 7,
+      "title": "Are You Ok? (feat. Pharrell Williams)",
+      "composers": "John Stephens / Pharrell Williams / Kawan &quot;KP&quot; Prather / Levens\n                  &quot;Sweata&quot; Jean",
+      "performer": "John Legend feat. Pharrell Williams",
+      "time": "2:38"
+    },
+    {
+      "num": 8,
+      "title": "Under the Bridge Introduction",
+      "composers": "Matt Jones / Pharrell Williams",
+      "performer": "John Legend",
+      "time": "0:29"
+    },
+    {
+      "num": 9,
+      "title": "Under the Bridge",
+      "composers": "John Stephens / Pharrell Williams / Kawan &quot;KP&quot; Prather / Levens\n                  &quot;Sweata&quot; Jean",
+      "performer": "John Legend",
+      "time": "3:00"
+    },
+    {
+      "num": 10,
+      "title": "Next Time (feat. Pharrell Williams)",
+      "composers": "John Stephens / Pharrell Williams / Samm Henshaw",
+      "performer": "John Legend feat. Pharrell Williams",
+      "time": "3:27"
+    },
+    {
+      "num": 11,
+      "title": "Bodies on the Floor – Taps Intro",
+      "composers": "",
+      "performer": "John Legend",
+      "time": "0:18"
+    },
+    {
+      "num": 12,
+      "title": "Bodies on the Floor (feat. Clipse)",
+      "composers": "John Stephens / Pharrell Williams / Terrence Thornton / Gene Thornton /\n                  Samm Henshaw",
+      "performer": "John Legend feat. Clipse",
+      "time": "3:48"
+    },
+    {
+      "num": 13,
+      "title": "Doing Me",
+      "composers": "John Stephens / Pharrell Williams / Kawan &quot;KP&quot; Prather / Samm\n                  Henshaw",
+      "performer": "John Legend",
+      "time": "3:15"
+    },
+    {
+      "num": 14,
+      "title": "Fireflies (feat. Pharrell Williams)",
+      "composers": "Pharrell Williams",
+      "performer": "John Legend feat. Pharrell Williams",
+      "time": "3:02"
+    },
+    {
+      "num": 15,
+      "title": "Everything",
+      "composers": "John Stephens / Pharrell Williams",
+      "performer": "John Legend",
+      "time": "3:23"
+    },
+    {
+      "num": 16,
+      "title": "Sail Off",
+      "composers": "John Stephens / Pharrell Williams / Samm Henshaw",
+      "performer": "John Legend",
+      "time": "3:31"
+    }
+  ]
+}

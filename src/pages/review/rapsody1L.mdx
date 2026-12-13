@@ -16,8 +16,9 @@ import AdvJS3 from "../review/adv3";
 
 import { Link } from "gatsby";
 
-import Review1 from "../review/rapsody3.mdx";
-import Review2 from "../review/rapsody2.mdx";
+import Review1 from "../review/rapsody4.mdx";
+import Review2 from "../review/rapsody3.mdx";
+import Review3 from "../review/rapsody2.mdx";
 
 <p className="largeP">Album review</p>
 <h1 className="h1--no--margin">{props.pageContext.frontmatter.title}</h1>
@@ -112,6 +113,9 @@ import Review2 from "../review/rapsody2.mdx";
 	<Column colMd={3} colLg={3} noGutterMdLeft>
     <Review2 />
   </Column>
+	<Column colMd={3} colLg={3} noGutterMdLeft>
+		<Review3 />
+	</Column>
 </Row>
 
 <AdvJS3 />
