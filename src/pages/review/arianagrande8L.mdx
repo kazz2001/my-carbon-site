@@ -1,0 +1,121 @@
+---
+title: "Ariana Grande / petal"
+description: "Album Review of Ariana Grande / petal"
+keywords: "Ariana Grande, petal"
+---
+
+import { Slider, Button } from "@carbon/react";
+import { ArrowUpRight } from "@carbon/icons-react";
+
+import SliderJS1 from "../review/slider1";
+import SliderJS2 from "../review/slider2";
+import SliderJS3 from "../review/slider3";
+import SliderJS4 from "../review/slider4";
+import AdvJS2 from "../review/adv2";
+import AdvJS3 from "../review/adv3";
+
+import { Link } from "gatsby";
+import Review1 from "../review/arianagrande7.mdx";
+import Review2 from "../review/arianagrande6.mdx";
+import Review3 from "../review/arianagrande5.mdx";
+import Review4 from "../review/arianagrande4.mdx";
+
+<p className="largeP">Album Review</p>
+<h1 className="h1--no--margin">{props.pageContext.frontmatter.title}</h1>
+
+<Row  className="image-card-group">
+	<Column colMd={3} colLg={4} noGutterMdLeft="">
+       <ImageCard>
+
+![Ariana Grande / petal](../../images/cd/arianagrande8L.jpg)
+
+</ImageCard>
+	</Column>
+	<Column colMd={4} colLg={8} noGutterMdLeft="">
+		<p>
+			前作『eternal sunshine』から約2年ぶりとなる通算8作目のスタジオ・アルバム。第69回グラミー賞では最優秀ポップ・ヴォーカル・アルバムにノミネートされている。
+      <br/>Ariana 自身が本作を「冷たく硬く、困難なものの亀裂から育っていく生命力に満ち溢れたもの」と表現するように、過酷なアスファルトの隙間に芽吹く花びらを象徴としている。
+			従来の「思いやりや優しさ」を前面に出した作風から一転し、本人が「少し野性的（feral）」で「むき出しの怒り（unfiltered
+      rage）」から書いたと語る通り、世間の過剰な詮索やパブリック・イメージと決別する強い自己主張が貫かれている。
+      <br/>サウンドは、シューゲイザーからUKガラージ、トラップ、80sポップ・ロックまで多彩なジャンルを大胆に横断している。多角的なアプローチを取り入れつつも、不穏な低音や軋む電子音、ダークで幽玄なアンビエンスによって全編のトーンが緻密に統制されている。
+			先鋭的な音響実験を恐れずに散りばめながら、アルバム一枚を通して美しく均整の取れた一体感を獲得しているのが特徴だ。
+      <br/>本作に客演アーティストは一切参加しておらず、純粋なソロ作品として完結している。制作陣も極めてミニマルに絞られており、Ariana 自身と長年の盟友
+      Ilya Salmanzadeh が全曲を共同で作詞・作曲し、エグゼクティブ・プロデュースを担当した。
+			一部の先行曲等には Max Martinが制作・作曲に加わり、Ariana 自身もボーカル・アレンジやサウンド・エンジニアリングに深く関わって音像を綿密に設計していて、単なるシンガーにとどまらない、総合的なクリエイターとしての成熟をうかがわせている。
+      <br/>ウィスパーボイスや中低音域の柔らかなレイヤーを多用し、怒りを大声で叫ぶのではなく、静けさと冷徹な抑制によって表現することで、かえって生々しい凄みと親密さを歌声に宿らせている。
+      <br/>リリックでは恋愛の破局と、メディアや大衆との過酷な関係性を重ね合わせた二重構造の表現が際立っているが、決して被害者ぶることなく、自らの痛みや境界線と対峙して自己受容へと向かう、パーソナルでリアルなトーンが貫かれている。
+		</p>
+		<div>
+		  <Button className="button-right-mergin"  href="https://link.amazon/B0fLf7Fxi" renderIcon={ArrowUpRight} size='sm' kind='primary'>
+  	    amazon.com
+  	  </Button>
+  	  <Button className="button-right-mergin"  href="https://link.amazon/B0iCd6c8A" renderIcon={ArrowUpRight} size='sm' kind='secondary'>
+  	    amazon.co.jp
+  	  </Button>
+			<Button className="button-right-mergin"  href="https://apple.co/4eQoCaK" renderIcon={ArrowUpRight} size='sm' kind='tertiary'>
+  	    apple music
+  	  </Button>
+		<AdvJS2/>
+		</div>
+	</Column>
+</Row>
+<Row >
+	<Column colMd={4} colLg={4} noGutterMdLeft="">
+		<div>
+		  <h3>Score card</h3>
+			<SliderJS1 value="5" />
+		  <SliderJS2 value="1" />
+			<SliderJS3 value="1" />
+		  <SliderJS4 value="8" />
+		</div>
+	</Column>
+	<Column colMd={4} colLg={8} noGutterMdLeft="">
+		<div>
+			<h3>Producers</h3>
+			<p>
+				Ariana Grande and ILYA(1,5,6,7,8,9,10,11,12)
+				<br/>Ariana Grande, ILYA and Max Martin(2,3,4)
+			</p>
+			<h3>Guests</h3>
+			<p>
+				
+			</p>
+		</div>
+	</Column>
+</Row>
+
+<h3>Tracks</h3>
+
+| No. | Title                        | Composers                       | Performer     | Time |
+| --- | ---------------------------- | ------------------------------- | ------------- | ---- |
+| 1   | kiss me                      | Ariana Grande, Ilya             | Ariana Grande | 3:39 |
+| 2   | hate that i made you love me | Ariana Grande, Ilya, Max Martin | Ariana Grande | 3:17 |
+| 3   | petal                        | Ariana Grande, Ilya, Max Martin | Ariana Grande | 3:04 |
+| 4   | stay                         | Ariana Grande, Ilya, Max Martin | Ariana Grande | 2:28 |
+| 5   | oh well                      | Ariana Grande, Ilya             | Ariana Grande | 3:16 |
+| 6   | big feelings                 | Ariana Grande, Ilya             | Ariana Grande | 2:53 |
+| 7   | freak                        | Ariana Grande, Ilya             | Ariana Grande | 3:19 |
+| 8   | warning signs (interlude)    | Ariana Grande, Ilya             | Ariana Grande | 1:17 |
+| 9   | like i do                    | Ariana Grande, Ilya             | Ariana Grande | 2:47 |
+| 10  | never get over me            | Ariana Grande, Ilya             | Ariana Grande | 3:48 |
+| 11  | bad thing (bunny hop)        | Ariana Grande, Ilya             | Ariana Grande | 3:28 |
+| 12  | nowhere, nobody              | Ariana Grande, Ilya             | Ariana Grande | 2:52 |
+
+<h3>Other Reviews</h3>
+
+<Row>
+  <Column colMd={3} colLg={3} noGutterMdLeft>
+    <Review1 />
+  </Column>
+  <Column colMd={3} colLg={3} noGutterMdLeft>
+    <Review2 />
+  </Column>
+  <Column colMd={3} colLg={3} noGutterMdLeft>
+    <Review3 />
+  </Column>
+  <Column colMd={3} colLg={3} noGutterMdLeft>
+    <Review4 />
+  </Column>
+</Row>
+
+<AdvJS3 />

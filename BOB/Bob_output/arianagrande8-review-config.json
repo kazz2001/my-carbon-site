@@ -1,0 +1,146 @@
+{
+  "artistName": "Ariana Grande",
+  "artistNameJa": "",
+  "albumTitle": "petal",
+  "albumTitleJa": "",
+  "albumNumber": "1",
+  "identifier": "arianagrande8",
+  "reviewPara1": "前作『eternal sunshine』から約2年ぶりとなる通算8作目のスタジオ・アルバム。第69回グラミー賞では最優秀ポップ・ヴォーカル・アルバムにノミネートされている。\n            Ariana 自身が本作を「冷たく硬く、困難なものの亀裂から育っていく生命力に満ち溢れたもの」と表現するように、過酷なア��ファルトの隙間に芽吹く花びらを象徴としている。",
+  "reviewPara2": "従来の「思いやりや優しさ」を前面に出した作風から一転し、本人が「少し野性的（feral）」で「むき出しの怒り（unfiltered\n            rage）」から書いたと語る通り、世間の過剰な詮索やパブリック・イメージと決別する強い自己主張が貫かれている。\n            サウンドは、シューゲイザーからUKガラージ、トラップ、80sポップ・ロックまで多彩なジャンルを大胆に横断している。多角的なアプローチを取り入れつつも、不穏な低音や軋む電子音、ダークで幽玄なアンビエンスによって全編のトーンが緻密に統制されている。",
+  "reviewPara3": "先鋭的な音響実験を恐れずに散りばめながら、アルバム一枚を通して美しく均整の取れた一体感を獲得しているのが特徴だ。\n            本作に客演アーティストは一切参加しておらず、純粋なソロ作品として完結している。制作陣も極めてミニマルに絞られており、Ariana 自身と長年の盟友\n            Ilya Salmanzadeh が全曲を共同で作詞・作曲し、エグゼクティブ・プロデュースを担当した。",
+  "reviewPara4": "一部の先行曲等には Max Martin\n            が制作・作曲に加わり、Ariana 自身もボーカル・アレンジやサウンド・エンジニアリングに深く関わって音像を綿密に設計していて、単なるシンガーにとどまらない、総合的なクリエイターとしての成熟をうかがわせている。\n            ウィスパーボイスや中低音域の柔らかなレイヤーを多用し、怒りを大声で叫ぶのではなく、静けさと冷徹な抑制によって表現することで、かえって生々しい凄みと親密さを歌声に宿らせている。\n            リリックでは恋愛の破局と、メディアや大衆との過酷な関係性を重ね合わせた二重構造の表現が際立っているが、決して被害者ぶることなく、自らの痛みや境界線と対峙して自己受容へと向かう、パーソナルでリアルなトーンが貫かれている。",
+  "score1": "5",
+  "score2": "1",
+  "score3": "1",
+  "score4": "4",
+  "producers": "Ariana Grande and ILYA(1,5,6,7,8,9,10,11,12)\n\nAriana Grande, ILYA and Max Martin(2,3,4)",
+  "guests": "",
+  "amazonCom": "https://amzn.to/XXXXXXX",
+  "amazonJp": "https://amzn.to/XXXXXXX",
+  "appleMusic": "https://music.apple.com/us/album/1895420989",
+  "best50Year": "",
+  "best50Rank": "",
+  "relatedReviews": [
+    {
+      "identifier": "arianagrande7",
+      "artistName": "Ariana Grande",
+      "albumTitle": "Eternal Sunshine"
+    },
+    {
+      "identifier": "arianagrande6",
+      "artistName": "Ariana Gramde",
+      "albumTitle": "Positions"
+    },
+    {
+      "identifier": "arianagrande5",
+      "artistName": "Ariana Grande",
+      "albumTitle": "Thank U, Next"
+    },
+    {
+      "identifier": "arianagrande4",
+      "artistName": "Ariana Grande",
+      "albumTitle": "Sweetner"
+    },
+    {
+      "identifier": "arianagrande3",
+      "artistName": "Ariana Grande",
+      "albumTitle": "Dangerous Woman"
+    },
+    {
+      "identifier": "arianagrande2",
+      "artistName": "Ariana Grande",
+      "albumTitle": "My Everything"
+    },
+    {
+      "identifier": "arianagrande1",
+      "artistName": "Ariana Grande",
+      "albumTitle": "Yours Truely"
+    }
+  ],
+  "tracks": [
+    {
+      "num": 1,
+      "title": "kiss me",
+      "composers": "Ariana Grande, Ilya",
+      "performer": "Ariana Grande",
+      "time": "3:39"
+    },
+    {
+      "num": 2,
+      "title": "hate that i made you love me",
+      "composers": "Ariana Grande, Ilya, Max Martin",
+      "performer": "Ariana Grande",
+      "time": "3:17"
+    },
+    {
+      "num": 3,
+      "title": "petal",
+      "composers": "Ariana Grande, Ilya, Max Martin",
+      "performer": "Ariana Grande",
+      "time": "3:04"
+    },
+    {
+      "num": 4,
+      "title": "stay",
+      "composers": "Ariana Grande, Ilya, Max Martin",
+      "performer": "Ariana Grande",
+      "time": "2:28"
+    },
+    {
+      "num": 5,
+      "title": "oh well",
+      "composers": "Ariana Grande, Ilya",
+      "performer": "Ariana Grande",
+      "time": "3:16"
+    },
+    {
+      "num": 6,
+      "title": "big feelings",
+      "composers": "Ariana Grande, Ilya",
+      "performer": "Ariana Grande",
+      "time": "2:53"
+    },
+    {
+      "num": 7,
+      "title": "freak",
+      "composers": "Ariana Grande, Ilya",
+      "performer": "Ariana Grande",
+      "time": "3:19"
+    },
+    {
+      "num": 8,
+      "title": "warning signs (interlude)",
+      "composers": "Ariana Grande, Ilya",
+      "performer": "Ariana Grande",
+      "time": "1:17"
+    },
+    {
+      "num": 9,
+      "title": "like i do",
+      "composers": "Ariana Grande, Ilya",
+      "performer": "Ariana Grande",
+      "time": "2:47"
+    },
+    {
+      "num": 10,
+      "title": "never get over me",
+      "composers": "Ariana Grande, Ilya",
+      "performer": "Ariana Grande",
+      "time": "3:48"
+    },
+    {
+      "num": 11,
+      "title": "bad thing (bunny hop)",
+      "composers": "Ariana Grande, Ilya",
+      "performer": "Ariana Grande",
+      "time": "3:28"
+    },
+    {
+      "num": 12,
+      "title": "nowhere, nobody",
+      "composers": "Ariana Grande, Ilya",
+      "performer": "Ariana Grande",
+      "time": "2:52"
+    }
+  ]
+}

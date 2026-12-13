@@ -1,0 +1,131 @@
+{
+  "artistName": "DOMi &amp; JD Beck",
+  "artistNameJa": "",
+  "albumTitle": "WHO ASKED?",
+  "albumTitleJa": "",
+  "albumNumber": "1",
+  "identifier": "domiandjdbeck2",
+  "reviewPara1": "グラミー賞2部門ノミネートのデビュー作『NOT TiGHT』（2022年）以来、4年ぶり2枚目のアルバム。前作リリースからの4年間はSNSの更新も停止し目立った活動がなかったが、その沈黙を破り本作が届けられた。\n            豪華ゲストが話題を呼んだ前作とは対照的に、外部ゲストに頼らず、DOMiとJD BECK自身を中心に作り上げたコンセプト作で、楽譜制作ソフト「Sibelius」で全ての音をあらかじめ書き上げてから演奏し直すという徹底したアプローチを採用している。",
+  "reviewPara2": "12人編成の小管弦楽団（シンフォニエッタ）を導入し、オープニングからエピローグまでが交響曲のように繋がる、緻密な音の物語を描き出している。\n            超高速の変拍子ドラムと流れるようなキーボードに、弦楽器や木管楽器が緻密に絡み合う高度に構築されたサウンドで、JAZZをベースにしつつも、J.\n            Dilla的なオフビートやドラムンベースの要素、アヴァンギャルドな電子音響が、ダミーヘッドマイク（Neumann KU 100）による立体的な録音と合わさり、高精細で立体的な音響空間を作り出している。",
+  "reviewPara3": "\n            \n            ソロイストの客演を置かず、制作は本人たちのみによる一方、裏方陣が重要な役割を果たしている。Death GripsのZach Hillがサウンドデザインとしてグリッチな電子音響を付加し、DOMiの兄であるNoé\n            Degalleが「CONCERTiNO」など3曲の共同作曲・管弦楽編曲を担当 している。\n            多くの曲でDOMiとJD BECK自らのボーカルが全面的にフィーチャーされているのも前作からの変化で、単に歌として主役を張るのではなく、輪唱のように重なり合う緻密な対位法やハモり、管弦楽パートとの重複を駆使し、声をひとつの楽器、あるいは音響テクスチャーとして巧みにアンサンブルの中に組み込んでいるのが特徴になっている。",
+  "reviewPara4": "\n            リリックでは、対立や孤立、日常からの脱出、あるいは時間の経過や、それに従う成長・老いといったテーマが、詩的でミステリアスな言葉で表現されている。\n            一曲一曲は非常に凝った作りだが、アルバムを通して聴くと展開の起伏に乏しいところもあり、全体としてやや平板に感じられるのが惜しい気がする。",
+  "score1": "5",
+  "score2": "1",
+  "score3": "2",
+  "score4": "4",
+  "producers": "Domi &amp; JD Beck(all)",
+  "guests": "",
+  "amazonCom": "https://amzn.to/XXXXXXX",
+  "amazonJp": "https://amzn.to/XXXXXXX",
+  "appleMusic": "https://music.apple.com/us/album/6783171570",
+  "best50Year": "",
+  "best50Rank": "",
+  "relatedReviews": [],
+  "tracks": [
+    {
+      "num": 1,
+      "title": "ÉPiPHANiE",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "02:33"
+    },
+    {
+      "num": 2,
+      "title": "HAD ENOUGH",
+      "composers": "DOMi LOUNA, JD Beck, Brandon Anderson",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "03:20"
+    },
+    {
+      "num": 3,
+      "title": "EXiT",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "02:53"
+    },
+    {
+      "num": 4,
+      "title": "SiLHOUETTE",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "03:30"
+    },
+    {
+      "num": 5,
+      "title": "GROWiNG OLDER",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "03:35"
+    },
+    {
+      "num": 6,
+      "title": "SOME THiNGS NEVER CHANGE",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "03:50"
+    },
+    {
+      "num": 7,
+      "title": "RAiN",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "03:00"
+    },
+    {
+      "num": 8,
+      "title": "SMALL EYES",
+      "composers": "DOMi LOUNA, JD Beck, Noé Degalle",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "03:39"
+    },
+    {
+      "num": 9,
+      "title": "LOVELY MASQUERADE",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "02:49"
+    },
+    {
+      "num": 10,
+      "title": "PUZZLE PiECES",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "04:14"
+    },
+    {
+      "num": 11,
+      "title": "PHANTOM THREAD",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "03:34"
+    },
+    {
+      "num": 12,
+      "title": "OUT OF SYNC",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "03:52"
+    },
+    {
+      "num": 13,
+      "title": "CONCERTiNO (FOR PiANO, DRUMS &amp; ORCHESTRA)",
+      "composers": "DOMi LOUNA, JD Beck, Noé Degalle",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "05:04"
+    },
+    {
+      "num": 14,
+      "title": "CLiMBiNG HiGH",
+      "composers": "DOMi LOUNA, JD Beck",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "03:32"
+    },
+    {
+      "num": 15,
+      "title": "ÉPiLOGUE",
+      "composers": "DOMi LOUNA, JD Beck, Noé Degalle",
+      "performer": "DOMi &amp; JD BECK",
+      "time": "04:04"
+    }
+  ]
+}

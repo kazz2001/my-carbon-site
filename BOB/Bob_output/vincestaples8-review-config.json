@@ -1,0 +1,132 @@
+{
+  "artistName": "Vince Staples",
+  "artistNameJa": "",
+  "albumTitle": "Cry Baby",
+  "albumTitleJa": "",
+  "albumNumber": "1",
+  "identifier": "vincestaples8",
+  "reviewPara1": "前作『Dark Times』（2024年）から約2年ぶり、通算7作目のスタジオ・アルバムである。長年所属したDef Jamから独立を果たし、32歳となった2026年6月5日にリリースされた\n            前2作で見られた地元への郷愁や極めて内省的な個人史の探求から一転し、現代アメリカ社会の暗部に鋭く視線を向けたコンセプチュアルな作品である。銃撃事件や人種差別、警察暴力、メディアによる大衆操作といった日常化する惨事と制度的矛盾を告発している\n            。",
+  "reviewPara2": "全10曲で約35分とコンパクトに引き締まり、無駄を削ぎ落とした緊張感が全編を貫いている。\n            従来のヒップホップ的なビートメイキングから大きく方向転換し、エレキギターや生ベース、ドラムスを中心としたポストパンクやガレージロックのバンドサウンドを取り入れている。",
+  "reviewPara3": "歪んだアンプの質感や骨太なベース、疾走感あふれるドラムが融合し、肉体的かつ生々しいエネルギーを放つ荒削りなバンドサウンドを構築している。\n            客演ボーカルは一切招かず、Vince Staples単独で歌い切っており、 自身とMike HectorやSAINT MINOがアグレッシブなトラック制作を主導している。",
+  "reviewPara4": "\n            Vocal/Rapでは過去作で見られた抑制の効いた冷徹なフロウにとどまらず、焦燥感や憤りを露わにした攻撃的なデリバリーへと振り切っている。キャッチーかつ毒気のあるフック、哀愁を帯びたメロディックな歌唱を使い分け、生々しい肉声をダイレクトに響かせている。",
+  "score1": "4",
+  "score2": "2",
+  "score3": "2",
+  "score4": "4",
+  "producers": "Mike Hector, SAINT MINO and Vince Staples(all)",
+  "guests": "",
+  "amazonCom": "https://amzn.to/XXXXXXX",
+  "amazonJp": "https://amzn.to/XXXXXXX",
+  "appleMusic": "https://music.apple.com/us/album/1887627836",
+  "best50Year": "",
+  "best50Rank": "",
+  "relatedReviews": [
+    {
+      "identifier": "vincestaples7",
+      "artistName": "Vince Staples",
+      "albumTitle": "Dark Times"
+    },
+    {
+      "identifier": "vincestaples6",
+      "artistName": "Vince Staples",
+      "albumTitle": "Ramona Park Broke My Heart"
+    },
+    {
+      "identifier": "vincestaples5",
+      "artistName": "Vince Staples",
+      "albumTitle": "Vince Staples"
+    },
+    {
+      "identifier": "vincestaples4",
+      "artistName": "Vince Staples",
+      "albumTitle": "FM!"
+    },
+    {
+      "identifier": "vincestaples3",
+      "artistName": "Vince Staples",
+      "albumTitle": "Big FIsh Theory"
+    },
+    {
+      "identifier": "vincestaples2",
+      "artistName": "Vince Staples",
+      "albumTitle": "Summertime '06"
+    },
+    {
+      "identifier": "vincestaples1",
+      "artistName": "Vince Staples",
+      "albumTitle": "Hell Can Wait"
+    }
+  ],
+  "tracks": [
+    {
+      "num": 1,
+      "title": "Blackberry Marmalade",
+      "composers": "Vincent Staples, Mike Hector, Solal Tong Cuong",
+      "performer": "Vince Staples",
+      "time": "3:52"
+    },
+    {
+      "num": 2,
+      "title": "Go! Go! Gorilla",
+      "composers": "Vincent Staples, Mino Drerup, Kurtis Wells, Zach Fogarty, Tyler Page",
+      "performer": "Vince Staples",
+      "time": "3:31"
+    },
+    {
+      "num": 3,
+      "title": "White Flag",
+      "composers": "Vincent Staples, Mino Drerup, Joseph Harrison, Homer Steinweiss",
+      "performer": "Vince Staples",
+      "time": "2:34"
+    },
+    {
+      "num": 4,
+      "title": "The Running Man",
+      "composers": "Vincent Staples, Mino Drerup, Homer Steinweiss, Paul Casteluzzo",
+      "performer": "Vince Staples",
+      "time": "3:22"
+    },
+    {
+      "num": 5,
+      "title": "TV Guide",
+      "composers": "Vincent Staples, Mino Drerup, Joseph Harrison, Afolabi Osinulu",
+      "performer": "Vince Staples",
+      "time": "4:24"
+    },
+    {
+      "num": 6,
+      "title": "The Big Bad Wolf",
+      "composers": "Vincent Staples, Mike Hector, Noah Ehler, Ryan James Carr, Ricky Walters",
+      "performer": "Vince Staples",
+      "time": "2:12"
+    },
+    {
+      "num": 7,
+      "title": "Only In America",
+      "composers": "Vincent Staples, Mino Drerup, Afolabi Osinulu, Tyler Page",
+      "performer": "Vince Staples",
+      "time": "4:29"
+    },
+    {
+      "num": 8,
+      "title": "Do You Know The Devil",
+      "composers": "Vincent Staples, Mike Hector, Adeyinka Bankole-Ojo, Bach Nguyen-Tran",
+      "performer": "Vince Staples",
+      "time": "3:09"
+    },
+    {
+      "num": 9,
+      "title": "Cotton",
+      "composers": "Vincent Staples, Mike Hector, Leoren Davis",
+      "performer": "Vince Staples",
+      "time": "3:43"
+    },
+    {
+      "num": 10,
+      "title": "7 In The Morning",
+      "composers": "Vincent Staples, Mike Hector, Ryan James Carr, Mike Baretz",
+      "performer": "Vince Staples",
+      "time": "4:08"
+    }
+  ]
+}
