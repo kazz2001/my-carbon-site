@@ -27,6 +27,8 @@
       path: /cd/2016
 - title: Best 50 Albums 
   pages:
+    - title: 2026
+      path: /best50/2026
     - title: 2025
       path: /best50/2025
     - title: 2024
